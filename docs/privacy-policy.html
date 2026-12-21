@@ -46,7 +46,7 @@
 <header>
   <h1>مركز أهل الحديث والأثر</h1>
   <p>سياسة الخصوصية · Privacy Policy</p>
-  <p class="muted">آخر تحديث: ٨ نوفمبر ٢٠٢٦ · Last updated: 8 November 2026</p>
+  <p class="muted">آخر تحديث: ٢٠ ديسمبر ٢٠٢٦ · Last updated: 20 December 2026</p>
 </header>
 <nav><a href="#ar">العربية</a><a href="#en">English</a></nav>
 
@@ -64,7 +64,7 @@
 <tr><td>الرسائل، والرسائل الصوتية، والصور، والملفات، والتفاعلات</td><td>ما ترسله في القنوات</td><td>لعرضها لأعضاء القناة.</td></tr>
 <tr><td>صوتك في الفصل المباشر</td><td>عندما تتحدث على المنصة فقط</td><td>ليسمعك الفصل. تُسجَّل الدروس وتُنشر في قناة التسجيلات.</td></tr>
 <tr><td>شاشة المعلم</td><td>عند مشاركة الشاشة</td><td>تُبث مباشرة للفصل ولا تُحفظ.</td></tr>
-<tr><td>حضور الفصول، ورفع اليد، وآخر رسالة قرأتها</td><td>استخدامك للتطبيق</td><td>لتشغيل الفصل وعدّاد الرسائل غير المقروءة. حالة «متصل» لا تُحفظ.</td></tr>
+<tr><td>حضور الفصول، ورفع اليد، وآخر رسالة قرأتها</td><td>استخدامك للتطبيق</td><td>لتشغيل الفصل وعدّاد الرسائل غير المقروءة، وليحتفظ المركز بسجل حضور كل درس. حالة «متصل» لا تُحفظ.</td></tr>
 <tr><td>رمز الإشعارات (FCM)</td><td>بعد سماحك بالإشعارات</td><td>لإرسال إشعار بدء الدرس والرسائل.</td></tr>
 <tr><td>بيانات تقنية: نوع الجهاز، ونظام التشغيل، وجودة الاتصال</td><td>ترسلها مكتبات Agora وFirebase تلقائياً</td><td>لتشغيل البث والإشعارات.</td></tr>
 </table></div>
@@ -88,7 +88,7 @@
 <li><strong>Agora:</strong> البث الصوتي المباشر في بعض الفصول.</li>
 <li><strong>Google:</strong> تسجيل الدخول بجوجل، والإشعارات (Firebase Cloud Messaging).</li>
 </ul>
-<p>من يرى ماذا داخل التطبيق: أعضاء القناة يرون رسائلها. مشرفو المركز يرون طلبات الانضمام ويديرون الأعضاء والمحتوى. قنوات الطلاب منفصلة عن قنوات الطالبات، والخادم هو من يفرض ذلك.</p>
+<p>من يرى ماذا داخل التطبيق: أعضاء القناة يرون رسائلها. مشرفو المركز يرون طلبات الانضمام ويديرون الأعضاء والمحتوى. قنوات الطلاب منفصلة عن قنوات الطالبات، والخادم هو من يفرض ذلك. ودردشة الدرس المباشر منفصلة كذلك: للطلاب دردشة وللطالبات دردشة، ويرى المعلمون والمشرفون الاثنتين. سجل الحضور لا يراه إلا المعلمون والمشرفون.</p>
 
 <h2>الحماية</h2>
 <p>تنتقل البيانات مشفّرة عبر HTTPS/TLS. الملفات مخزّنة في حاوية خاصة ولا تُفتح إلا بروابط مؤقتة تُصدر بعد التحقق من صلاحيتك. صلاحيات الوصول تُفرض في قاعدة البيانات نفسها لا في التطبيق.</p>
@@ -97,14 +97,16 @@
 <ul>
 <li>نحتفظ ببيانات حسابك ما دام حسابك قائماً.</li>
 <li>تبقى رسائلك حتى تحذفها أنت، أو يحذفها المشرفون، أو يُحذف حسابك.</li>
+<li>دردشة الدرس المباشر (دردشة الطلاب ودردشة الطالبات، بما فيها الصور والرسائل الصوتية) تُحفظ مع تسجيل الدرس للقراءة فقط، وتُحذف مع مرفقاتها عند حذف تسجيل ذلك الدرس.</li>
+<li>سجل حضور الدروس (الاسم الظاهر، والجنس، والصفة، ووقت الدخول لكل درس) يحتفظ به المركز، ويبقى بعد حذف الحساب، ويُحذف عند حذف تسجيل ذلك الدرس.</li>
 <li>تسجيلات الدروس والمراجع جزء من مكتبة المركز، وتبقى حتى يحذفها المشرفون.</li>
 <li>تُحذف الملفات من التخزين تلقائياً بعد حذف الرسالة أو الحساب المرتبط بها.</li>
 </ul>
 
 <h2 id="delete-ar">حذف الحساب</h2>
-<p>يمكنك حذف حسابك وجميع بياناتك في أي وقت من داخل التطبيق: الإعدادات ← «حذف الحساب» (أو من شاشة طلب الانضمام إن لم يُقبل بعد). ودون التطبيق: راسلنا من البريد المرتبط بحسابك على <a href="mailto:markazahlalhadithwalathar@gmail.com?subject=طلب%20حذف%20الحساب">markazahlalhadithwalathar@gmail.com</a> بعنوان «طلب حذف الحساب». التفاصيل في <a href="delete-account.html">صفحة حذف الحساب</a>.</p>
-<p>عند الحذف نزيل: حسابك، وملفك الشخصي، وطلب انضمامك، وكل رسائلك ومرفقاتها، وتفاعلاتك، وإشعاراتك، وسجل حضورك، ورموز الإشعارات.</p>
-<p>ما يبقى: تسجيلات الدروس المنشورة في مكتبة المركز (فإن كنت تحدثت على المنصة فصوتك جزء من التسجيل)، والدروس والمراجع التي أنشأها المعلّم بلا اسمه، وسجل إجراءات المشرفين بعد فصله عن اسمك.</p>
+<p>يمكنك حذف حسابك وجميع بياناتك في أي وقت من داخل التطبيق: الإعدادات ← «حذف الحساب» (أو من شاشة طلب الانضمام إن لم يُقبل بعد). ودون التطبيق: راسلنا من البريد المرتبط بحسابك على <a href="mailto:markazahlalhadithwalathar@gmail.com?subject=طلب%20حذف%20الحساب">markazahlalhadithwalathar@gmail.com</a> بعنوان «طلب حذف الحساب». التفاصيل في <a href="delete-account.html">صفحة حذف الحساب</a>. أما حسابات المديرين فهي حسابات عاملين يزيلها المركز.</p>
+<p>عند الحذف نزيل: حسابك، وملفك الشخصي، وطلب انضمامك، وكل رسائلك ومرفقاتها، وتفاعلاتك، وإشعاراتك، ورموز الإشعارات.</p>
+<p>ما يبقى: تسجيلات الدروس المنشورة في مكتبة المركز (فإن كنت تحدثت على المنصة فصوتك جزء من التسجيل)، والدروس والمراجع التي أنشأها المعلّم بلا اسمه، وسجل إجراءات المشرفين بعد فصله عن اسمك، وسجل حضور الدروس التي حضرتها (اسمك الظاهر، وجنسك، وصفتك، ووقت دخولك) بعد فصله عن حسابك، حتى يُحذف تسجيل ذلك الدرس.</p>
 
 <h2>الأطفال</h2>
 <p>التطبيق غير موجّه للأطفال دون ١٣ سنة بحساباتهم الخاصة. الطالب دون ١٣ سنة يستخدم التطبيق عبر حساب وليّ أمره وتحت إشرافه، ووليّ الأمر هو من يقدّم الطلب ويوافق على هذه السياسة. إن علمنا بحساب لطفل دون ١٣ سنة بلا موافقة وليّ أمره حذفناه.</p>
@@ -130,7 +132,7 @@
 <tr><td>Messages, voice notes, images, files and reactions</td><td>What you post in channels</td><td>To show them to the channel's members.</td></tr>
 <tr><td>Your voice in a live class</td><td>Only while you speak on stage</td><td>So the class hears you. Classes are recorded and published to the recordings channel.</td></tr>
 <tr><td>The teacher's screen</td><td>While screen sharing</td><td>Streamed live to the class; never stored.</td></tr>
-<tr><td>Class attendance, raised hands, last message read</td><td>Your use of the app</td><td>To run the class and the unread counters. Online status is never stored.</td></tr>
+<tr><td>Class attendance, raised hands, last message read</td><td>Your use of the app</td><td>To run the class and the unread counters, and so the center keeps an attendance record for each class. Online status is never stored.</td></tr>
 <tr><td>Notification token (FCM)</td><td>After you allow notifications</td><td>To notify you when a class starts and about messages.</td></tr>
 <tr><td>Technical data: device model, OS version, connection quality</td><td>Sent automatically by the Agora and Firebase libraries</td><td>To run live audio and notifications.</td></tr>
 </table></div>
@@ -154,7 +156,7 @@
 <li><strong>Agora:</strong> live audio for some classes.</li>
 <li><strong>Google:</strong> Sign in with Google, and notifications (Firebase Cloud Messaging).</li>
 </ul>
-<p>Who sees what inside the app: a channel's members see its messages. The center's supervisors see membership applications and manage members and content. Male and female students have separate channels, enforced by the server.</p>
+<p>Who sees what inside the app: a channel's members see its messages. The center's supervisors see membership applications and manage members and content. Male and female students have separate channels, enforced by the server. Live class chat is split the same way: one chat for male students, one for female students; teachers and supervisors see both. Only teachers and supervisors see attendance records.</p>
 
 <h2>Security</h2>
 <p>Data travels encrypted over HTTPS/TLS. Files sit in a private bucket and can only be opened through short-lived links issued after your access is checked. Access rules are enforced in the database itself, not in the app.</p>
@@ -163,14 +165,16 @@
 <ul>
 <li>We keep your account data for as long as your account exists.</li>
 <li>Your messages stay until you delete them, a supervisor deletes them, or your account is deleted.</li>
+<li>Live class chat (the men's and the women's chat, including images and voice notes) is kept, read-only, with the class recording, and is deleted with its attachments when that recording is deleted.</li>
+<li>Class attendance records (display name, gender, role and join time for each class) are kept by the center, including after an account is deleted, and are deleted when that class recording is deleted.</li>
 <li>Lecture recordings and resources are part of the center's library and stay until the supervisors delete them.</li>
 <li>Files are removed from storage automatically after the message or account they belong to is deleted.</li>
 </ul>
 
 <h2 id="delete-en">Deleting your account</h2>
-<p>You can delete your account and all your data at any time in the app: Settings → "حذف الحساب" (Delete account), or from the application screen if you have not been approved yet. Without the app: email <a href="mailto:markazahlalhadithwalathar@gmail.com?subject=Account%20deletion%20request">markazahlalhadithwalathar@gmail.com</a> from the address linked to your account, with the subject "Account deletion request". Details are on the <a href="delete-account.html">account deletion page</a>.</p>
-<p>Deletion removes your account, profile, membership application, all your messages and their attachments, your reactions, notifications, attendance records and notification tokens.</p>
-<p>What remains: lecture recordings already published in the center's library (if you spoke on stage, your voice is part of that recording), classes and resources a teacher created, without their name, and the supervisors' action log, unlinked from your name.</p>
+<p>You can delete your account and all your data at any time in the app: Settings → "حذف الحساب" (Delete account), or from the application screen if you have not been approved yet. Without the app: email <a href="mailto:markazahlalhadithwalathar@gmail.com?subject=Account%20deletion%20request">markazahlalhadithwalathar@gmail.com</a> from the address linked to your account, with the subject "Account deletion request". Details are on the <a href="delete-account.html">account deletion page</a>. Administrator accounts are staff accounts, removed by the center.</p>
+<p>Deletion removes your account, profile, membership application, all your messages and their attachments, your reactions, notifications and notification tokens.</p>
+<p>What remains: lecture recordings already published in the center's library (if you spoke on stage, your voice is part of that recording), classes and resources a teacher created, without their name, the supervisors' action log, unlinked from your name, and the attendance records of classes you attended (your display name, gender, role and join time), unlinked from your account, until that class recording is deleted.</p>
 
 <h2>Children</h2>
 <p>The app is not meant for children under 13 on their own accounts. A student under 13 uses the app through a parent's or guardian's account and under their supervision; the parent submits the application and accepts this policy. If we learn of an account held by a child under 13 without a parent's consent, we delete it.</p>
